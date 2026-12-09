@@ -221,3 +221,27 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Machine Learning model files
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.pt
+*.pth
+
+# Dataset files
+*.csv
+*.xlsx
+*.parquet
+
+# Logs and generated artifacts
+logs/
+artifacts/
+mlruns/
+
+# Secrets
+.env
+.env.*
+!.env.example
