@@ -245,3 +245,5 @@ mlruns/
 .env
 .env.*
 !.env.example
+
+artifact/
